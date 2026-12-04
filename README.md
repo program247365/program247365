@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Afternoon vibes!
+Rise and shine!
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Afternoon vibes!
 <br>
 
 - **Total Stars Earned:** 185 ⭐
-- **Total Commits (Public):** 162685 
+- **Total Commits (Public):** 162709 
 - **Followers:** 141 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Afternoon vibes!
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 28 total (4.0 per day)
+- **Commits:** 50 total (7.1 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -140,7 +140,8 @@ Afternoon vibes!
 
 ### 🏗️ Latest Releases
 <!-- recent_releases starts -->
-- 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.14.0) - Deskling 0.14.0
+- 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.2.0) - stoa 0.2.0
+- 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.15.0) - Deskling 0.15.0
 - 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.15.1) - v0.15.1
 - 🚀 [hackertuah](https://github.com/program247365/hackertuah/releases/tag/v0.5.0) - v0.5.0
 
@@ -148,11 +149,11 @@ Afternoon vibes!
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/5660cbe78813834ecb73175ebdb3e57de0ede150) - Update RSS feed. (Dec 02)
-- 💻 [program247365](https://github.com/program247365/program247365/commit/06998023f539e41fc3b031705b4f4f3069c235aa) - Update README with latest content (Dec 02)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/2b6dc6290c9031f423f2ccd17f8afa71cbbec526) - feat(brew): add photocraft (Nov 30)
-- 💻 [agent-plugins](https://github.com/SupernormalCo/agent-plugins/commit/0a1725ad940f3a98e1a5e9ba9fd425a31a723a13) - Publish from SupernormalCo/supermono@5ccc178ce046 (Nov 30)
-- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/3766295cfe206e3a1cef7d193a25e04a9c533f78) - deskling 0.14.0 (Nov 24)
+- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/7cd6a15b415e1ef66be6db6ae11465461c1075cc) - Update RSS feed. (Dec 04)
+- 💻 [deskling](https://github.com/program247365/deskling/commit/aee8507eddf4f75defc4187d4f3257a3d047436f) - Deskling 0.16.0 (Dec 03)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/b9503d0863f5ac6343a26a5fae3440985ca69689) - docs(worklog): wrap up the Rex move (Dec 03)
+- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/4598afa7ef0884cf58c4b578b7dec28e59ee13c5) - stoa 0.2.0 (Dec 03)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/478bf2ab2de74bd0fc36f158d2cd818b7a6ec914) - Update README with latest content (Dec 03)
 
 <!-- recent_commits ends -->
 
@@ -195,5 +196,5 @@ Afternoon vibes!
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 03, 2026 at 09:09 AM EST*
+*Last updated: December 04, 2026 at 04:27 AM EST*
 <!-- last_updated ends -->
