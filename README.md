@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Rise and shine!
+Good evening!
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Rise and shine!
 <br>
 
 - **Total Stars Earned:** 185 ⭐
-- **Total Commits (Public):** 162709 
+- **Total Commits (Public):** 162723 
 - **Followers:** 141 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Rise and shine!
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 50 total (7.1 per day)
+- **Commits:** 62 total (8.9 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -140,8 +140,8 @@ Rise and shine!
 
 ### 🏗️ Latest Releases
 <!-- recent_releases starts -->
-- 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.2.0) - stoa 0.2.0
-- 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.15.0) - Deskling 0.15.0
+- 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.3.1) - stoa 0.3.1
+- 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.16.1) - Deskling 0.16.1
 - 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.15.1) - v0.15.1
 - 🚀 [hackertuah](https://github.com/program247365/hackertuah/releases/tag/v0.5.0) - v0.5.0
 
@@ -149,11 +149,11 @@ Rise and shine!
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/7cd6a15b415e1ef66be6db6ae11465461c1075cc) - Update RSS feed. (Dec 04)
-- 💻 [deskling](https://github.com/program247365/deskling/commit/aee8507eddf4f75defc4187d4f3257a3d047436f) - Deskling 0.16.0 (Dec 03)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/b9503d0863f5ac6343a26a5fae3440985ca69689) - docs(worklog): wrap up the Rex move (Dec 03)
-- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/4598afa7ef0884cf58c4b578b7dec28e59ee13c5) - stoa 0.2.0 (Dec 03)
-- 💻 [program247365](https://github.com/program247365/program247365/commit/478bf2ab2de74bd0fc36f158d2cd818b7a6ec914) - Update README with latest content (Dec 03)
+- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/b0a9927a40be609c7c2fd4753c969455cc19e683) - stoa 0.3.1 (Dec 04)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/fe1d1145a40918a1abe406e6fa091083630aab76) - fix(rex): install the terminal font before setting it (Dec 04)
+- 💻 [deskling](https://github.com/program247365/deskling/commit/76305c9b2e5e86ed9c9f96fff8cebe0745edc89f) - Deskling 0.16.1 (Dec 04)
+- 💻 [agent-plugins](https://github.com/SupernormalCo/agent-plugins/commit/0352771c2104e7d623f777397a5ebfe10a4706ee) - Publish from SupernormalCo/supermono@3a2596dd3eee (Dec 04)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/496cc0e6a5f864ee79420ff766da3e7b418f6f86) - Update README with latest content (Dec 04)
 
 <!-- recent_commits ends -->
 
@@ -196,5 +196,5 @@ Rise and shine!
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 04, 2026 at 04:27 AM EST*
+*Last updated: December 04, 2026 at 03:06 PM EST*
 <!-- last_updated ends -->
