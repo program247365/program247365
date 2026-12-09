@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Hope you had a productive day!
+Burning the midnight oil?
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Hope you had a productive day!
 <br>
 
 - **Total Stars Earned:** 186 ⭐
-- **Total Commits (Public):** 162737 
+- **Total Commits (Public):** 162758 
 - **Followers:** 142 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Hope you had a productive day!
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 54 total (7.7 per day)
+- **Commits:** 75 total (10.7 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -149,10 +149,10 @@ Hope you had a productive day!
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/e04d33d4936e052fa5fc0defc9419a55137098f6) - docs: TODO with the known gaps after Linux support phase 1 (Dec 08)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/50fa26b53502081e818cd3e0c4845bf3c336e88f) - Update README with latest content (Dec 08)
 - 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/fa832fdbfa0fd344560921e8bc9fc0dbace51c00) - Update RSS feed. (Dec 08)
-- 💻 [program247365](https://github.com/program247365/program247365/commit/9eec48b7d1234ed2d4785117abadd78a034d3073) - Update README with latest content (Dec 08)
 - 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/b0a9927a40be609c7c2fd4753c969455cc19e683) - stoa 0.3.1 (Dec 04)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/fe1d1145a40918a1abe406e6fa091083630aab76) - fix(rex): install the terminal font before setting it (Dec 04)
 - 💻 [deskling](https://github.com/program247365/deskling/commit/76305c9b2e5e86ed9c9f96fff8cebe0745edc89f) - Deskling 0.16.1 (Dec 04)
 
 <!-- recent_commits ends -->
@@ -196,5 +196,5 @@ Hope you had a productive day!
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 08, 2026 at 12:28 PM EST*
+*Last updated: December 08, 2026 at 10:04 PM EST*
 <!-- last_updated ends -->
