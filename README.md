@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Burning the midnight oil?
+Good evening!
 <!-- greeting ends -->
 
 <div align="center">
@@ -66,8 +66,8 @@ Burning the midnight oil?
 <summary>📊 More Stats</summary>
 <br>
 
-- **Total Stars Earned:** 186 ⭐
-- **Total Commits (Public):** 162758 
+- **Total Stars Earned:** 187 ⭐
+- **Total Commits (Public):** 162762 
 - **Followers:** 142 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Burning the midnight oil?
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 75 total (10.7 per day)
+- **Commits:** 78 total (11.1 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -149,11 +149,11 @@ Burning the midnight oil?
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/e04d33d4936e052fa5fc0defc9419a55137098f6) - docs: TODO with the known gaps after Linux support phase 1 (Dec 08)
-- 💻 [program247365](https://github.com/program247365/program247365/commit/50fa26b53502081e818cd3e0c4845bf3c336e88f) - Update README with latest content (Dec 08)
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/fa832fdbfa0fd344560921e8bc9fc0dbace51c00) - Update RSS feed. (Dec 08)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/18e9f18fdb7e8c81bce66f2d98ef9ae8705ad4b0) - feat(rex): link the rex CLI into ~/.local/bin (Dec 09)
+- 💻 [agent-plugins](https://github.com/SupernormalCo/agent-plugins/commit/93a4d51d340d5d50c32a2d6a111dfcfabb98a188) - Publish from SupernormalCo/supermono@d2133365b0e2 (Dec 09)
+- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/35f8f116c0e3efcd0450098a5e40020d36d87387) - Update RSS feed. (Dec 09)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/77aca4aebc739002e902d44dd958790357a67c84) - Update README with latest content (Dec 09)
 - 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/b0a9927a40be609c7c2fd4753c969455cc19e683) - stoa 0.3.1 (Dec 04)
-- 💻 [deskling](https://github.com/program247365/deskling/commit/76305c9b2e5e86ed9c9f96fff8cebe0745edc89f) - Deskling 0.16.1 (Dec 04)
 
 <!-- recent_commits ends -->
 
@@ -196,5 +196,5 @@ Burning the midnight oil?
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 08, 2026 at 10:04 PM EST*
+*Last updated: December 09, 2026 at 02:42 PM EST*
 <!-- last_updated ends -->
