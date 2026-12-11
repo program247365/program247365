@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Hope you're having a great day!
+Morning, fellow developer!
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Hope you're having a great day!
 <br>
 
 - **Total Stars Earned:** 187 ⭐
-- **Total Commits (Public):** 162763 
+- **Total Commits (Public):** 162797 
 - **Followers:** 142 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Hope you're having a great day!
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 78 total (11.1 per day)
+- **Commits:** 88 total (12.6 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -140,20 +140,20 @@ Hope you're having a great day!
 
 ### 🏗️ Latest Releases
 <!-- recent_releases starts -->
+- 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.17.0) - v0.17.0
 - 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.3.1) - stoa 0.3.1
 - 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.16.1) - Deskling 0.16.1
-- 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.15.1) - v0.15.1
 - 🚀 [hackertuah](https://github.com/program247365/hackertuah/releases/tag/v0.5.0) - v0.5.0
 
 <!-- recent_releases ends -->
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [program247365](https://github.com/program247365/program247365/commit/e13a1692fe6e5d455bdb593a99227274dfb76d95) - Update README with latest content (Dec 09)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/18e9f18fdb7e8c81bce66f2d98ef9ae8705ad4b0) - feat(rex): link the rex CLI into ~/.local/bin (Dec 09)
-- 💻 [agent-plugins](https://github.com/SupernormalCo/agent-plugins/commit/93a4d51d340d5d50c32a2d6a111dfcfabb98a188) - Publish from SupernormalCo/supermono@d2133365b0e2 (Dec 09)
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/35f8f116c0e3efcd0450098a5e40020d36d87387) - Update RSS feed. (Dec 09)
-- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/b0a9927a40be609c7c2fd4753c969455cc19e683) - stoa 0.3.1 (Dec 04)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/fac64f13cc84cd5a94ab675b9e9b2efd6c7e5fea) - docs(worklog): Brewfile failures no longer pass silently (Dec 11)
+- 💻 [looper](https://github.com/program247365/looper/commit/b74635aeae2336e9fb9736629243477af4e5805f) - build(release): wait on the CI run with gh run watch (Dec 10)
+- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/e1a4393756505336f317176b0772ea798d88e75d) - Update looper to v0.17.0 (Dec 10)
+- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/c07bf9c5d09bae97ba79c0367a91c7a21206e657) - Update RSS feed. (Dec 10)
+- 💻 [agentd](https://github.com/program247365/agentd/commit/3ba1a1d5ddbc5061bc5a79e26859f8b3894192ee) - agentd 0.3.5: exclude a session, forget one everywhere (Dec 10)
 
 <!-- recent_commits ends -->
 
@@ -196,5 +196,5 @@ Hope you're having a great day!
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 10, 2026 at 07:03 AM EST*
+*Last updated: December 11, 2026 at 12:09 AM EST*
 <!-- last_updated ends -->
