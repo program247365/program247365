@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Morning, fellow developer!
+Burning the midnight oil?
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Morning, fellow developer!
 <br>
 
 - **Total Stars Earned:** 187 ⭐
-- **Total Commits (Public):** 162797 
+- **Total Commits (Public):** 162802 
 - **Followers:** 142 
 - **Following:** 289
 - **Public Repositories:** 75
@@ -77,7 +77,7 @@ Morning, fellow developer!
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 88 total (12.6 per day)
+- **Commits:** 78 total (11.1 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -140,7 +140,7 @@ Morning, fellow developer!
 
 ### 🏗️ Latest Releases
 <!-- recent_releases starts -->
-- 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.17.0) - v0.17.0
+- 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.18.0) - v0.18.0
 - 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.3.1) - stoa 0.3.1
 - 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.16.1) - Deskling 0.16.1
 - 🚀 [hackertuah](https://github.com/program247365/hackertuah/releases/tag/v0.5.0) - v0.5.0
@@ -149,11 +149,11 @@ Morning, fellow developer!
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
+- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/86c1e2d5b4453ef78f67ce9a335868fb297d3a0b) - Update looper to v0.18.0 (Dec 11)
+- 💻 [looper](https://github.com/program247365/looper/commit/c911dc80ef98c8912db658c3b4bde75f8886ccda) - Bump version to v0.18.0 (Dec 11)
+- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/4711312520ef39be32acf4e4391578b479717891) - Update RSS feed. (Dec 11)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/3258155bd878c49cd4986c3312f4fd2ac9d8d9b1) - Update README with latest content (Dec 11)
 - 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/fac64f13cc84cd5a94ab675b9e9b2efd6c7e5fea) - docs(worklog): Brewfile failures no longer pass silently (Dec 11)
-- 💻 [looper](https://github.com/program247365/looper/commit/b74635aeae2336e9fb9736629243477af4e5805f) - build(release): wait on the CI run with gh run watch (Dec 10)
-- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/e1a4393756505336f317176b0772ea798d88e75d) - Update looper to v0.17.0 (Dec 10)
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/c07bf9c5d09bae97ba79c0367a91c7a21206e657) - Update RSS feed. (Dec 10)
-- 💻 [agentd](https://github.com/program247365/agentd/commit/3ba1a1d5ddbc5061bc5a79e26859f8b3894192ee) - agentd 0.3.5: exclude a session, forget one everywhere (Dec 10)
 
 <!-- recent_commits ends -->
 
@@ -196,5 +196,5 @@ Morning, fellow developer!
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 11, 2026 at 12:09 AM EST*
+*Last updated: December 11, 2026 at 05:41 PM EST*
 <!-- last_updated ends -->
