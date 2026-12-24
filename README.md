@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Burning the midnight oil?
+Hope you're having a great day!
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,17 +67,17 @@ Burning the midnight oil?
 <br>
 
 - **Total Stars Earned:** 187 ⭐
-- **Total Commits (Public):** 162886 
+- **Total Commits (Public):** 162908 
 - **Followers:** 139 
 - **Following:** 289
-- **Public Repositories:** 76
+- **Public Repositories:** 77
 - **Public Gists:** 43
 - **Top Languages:** TypeScript, JavaScript, MDX
 
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 44 total (6.3 per day)
+- **Commits:** 64 total (9.1 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -140,6 +140,7 @@ Burning the midnight oil?
 
 ### 🏗️ Latest Releases
 <!-- recent_releases starts -->
+- 🚀 [which-model](https://github.com/program247365/which-model/releases/tag/v0.1.0) - which-model 0.1.0
 - 🚀 [looper](https://github.com/program247365/looper/releases/tag/v0.21.0) - v0.21.0
 - 🚀 [deskling](https://github.com/program247365/deskling/releases/tag/v0.18.0) - Deskling 0.18.0
 - 🚀 [homebrew-tap](https://github.com/program247365/homebrew-tap/releases/tag/stoa-v0.3.1) - stoa 0.3.1
@@ -149,11 +150,11 @@ Burning the midnight oil?
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [program247365](https://github.com/program247365/program247365/commit/a543a32616a3c9b4268139a89781a54c7a339590) - Update README with latest content (Dec 23)
-- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/b76086550a81e32936bba408803c7e350a857a42) - Update RSS feed. (Dec 23)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/4133abb0f7b22e1103247341afe6c53b792da1a5) - docs(search): rule covers kpr indexing and doctor's new checks (Dec 21)
-- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/3b1f2cbbbea4f444ba4ce92998c184ca199fee56) - Update looper to v0.21.0 (Dec 17)
-- 💻 [looper](https://github.com/program247365/looper/commit/466166801d3c0540f4b1a5ce444bce52ce23ccc7) - Bump version to v0.21.0 (Dec 17)
+- 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/41d10025a93935f6eb47d5d54744a8027c3ca595) - Update RSS feed. (Dec 24)
+- 💻 [which-model](https://github.com/program247365/which-model/commit/8eb150876d7d0dd1e4379cb3cc038450d748c96e) - Allow the one feed that refuses GitHub's servers in the live check (Dec 24)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/850c7254c2057fc0b6ce51981c7d51dc77e1656f) - feat(which-model): install it, its schedule and its skill (Dec 24)
+- 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/5d352d85c7dc25b4684e065e7a9970fce4fa5e5a) - which-model 0.1.0 (Dec 24)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/875f4b646b872bfafeb1da0355b60138e6511a49) - Update README with latest content (Dec 24)
 
 <!-- recent_commits ends -->
 
@@ -196,5 +197,5 @@ Burning the midnight oil?
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 23, 2026 at 11:03 PM EST*
+*Last updated: December 24, 2026 at 07:59 AM EST*
 <!-- last_updated ends -->
