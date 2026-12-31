@@ -67,17 +67,17 @@ Late night coding session?
 <br>
 
 - **Total Stars Earned:** 186 ⭐
-- **Total Commits (Public):** 162946 
+- **Total Commits (Public):** 162952 
 - **Followers:** 138 
 - **Following:** 289
-- **Public Repositories:** 77
+- **Public Repositories:** 78
 - **Public Gists:** 43
 - **Top Languages:** TypeScript, JavaScript, MDX
 
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 60 total (8.6 per day)
+- **Commits:** 49 total (7.0 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -150,11 +150,11 @@ Late night coding session?
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [program247365](https://github.com/program247365/program247365/commit/386a7961e4ae70a63d7d38427cc6d7303b668909) - Update README with latest content (Dec 30)
+- 💻 [long-way-home](https://github.com/program247365/long-way-home/commit/57b21c56b2c31f2fa93419050edd799cd0e3873f) - Add the MIT license (Dec 31)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/2ad96a80bbf558582b4f8421aab16e920eee9a55) - Update README with latest content (Dec 30)
 - 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/31a024536488db073c7e419ad4b3d694791668aa) - Update RSS feed. (Dec 30)
 - 💻 [looper](https://github.com/program247365/looper/commit/0ea264cf47151d7a144a9652c7a08eaa1a733673) - build: run tests before release-patch and release-minor bump the version (Dec 27)
 - 💻 [homebrew-tap](https://github.com/program247365/homebrew-tap/commit/b618effec0368b5480fe4346ead0976de3d36244) - Update looper to v0.21.1 (Dec 27)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/dd29fdc61686125ee73b6027baed8a840c6bfc7e) - fix(agentd): skip the LaunchAgents where agentd already runs (Dec 27)
 
 <!-- recent_commits ends -->
 
@@ -197,5 +197,5 @@ Late night coding session?
 </p>
 
 <!-- last_updated starts -->
-*Last updated: December 30, 2026 at 06:51 PM EST*
+*Last updated: December 30, 2026 at 11:17 PM EST*
 <!-- last_updated ends -->
