@@ -1,7 +1,7 @@
 # Hey there! I'm Kevin 👋
 
 <!-- greeting starts -->
-Late night coding session?
+Burning the midnight oil?
 <!-- greeting ends -->
 
 <div align="center">
@@ -67,7 +67,7 @@ Late night coding session?
 <br>
 
 - **Total Stars Earned:** 186 ⭐
-- **Total Commits (Public):** 162960 
+- **Total Commits (Public):** 162966 
 - **Followers:** 138 
 - **Following:** 289
 - **Public Repositories:** 78
@@ -77,7 +77,7 @@ Late night coding session?
 </details>
 
 ### 📈 This Week's Coding Stats
-- **Commits:** 41 total (5.9 per day)
+- **Commits:** 46 total (6.6 per day)
 - **Most Active Language:** TypeScript
 
 <!-- github_stats ends -->
@@ -150,9 +150,9 @@ Late night coding session?
 
 ### 💻 Recent Commits
 <!-- recent_commits starts -->
-- 💻 [program247365](https://github.com/program247365/program247365/commit/924d89296d13eaee2431473ec88a2da51957ad99) - Update README with latest content (Jan 01)
+- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/f8bb2043437906ba9743721e1498542589fa456c) - fix(dot): apfel tap conflict, Rex session naming, cargo bin on PATH (Jan 01)
+- 💻 [program247365](https://github.com/program247365/program247365/commit/2de4437f1f5ceb192cb3f7b22f37b2bca83d3de1) - Update README with latest content (Jan 01)
 - 💻 [paulgraham-rss](https://github.com/program247365/paulgraham-rss/commit/a6c84a06353fdaacb04d687977c77e9eee2c57b4) - Update RSS feed. (Jan 01)
-- 💻 [dotfiles](https://github.com/program247365/dotfiles/commit/075d07aec72b1b84b87f2fd2e7c69cf9f92fd176) - feat(hooks): block a launchctl bootout that could log the user out (Dec 31)
 - 💻 [long-way-home](https://github.com/program247365/long-way-home/commit/57b21c56b2c31f2fa93419050edd799cd0e3873f) - Add the MIT license (Dec 31)
 - 💻 [looper](https://github.com/program247365/looper/commit/0ea264cf47151d7a144a9652c7a08eaa1a733673) - build: run tests before release-patch and release-minor bump the version (Dec 27)
 
@@ -197,5 +197,5 @@ Late night coding session?
 </p>
 
 <!-- last_updated starts -->
-*Last updated: January 01, 2027 at 06:03 PM EST*
+*Last updated: January 01, 2027 at 11:01 PM EST*
 <!-- last_updated ends -->
